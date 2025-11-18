@@ -1,0 +1,62 @@
+   <!DOCTYPE html>
+   <html lang="id">
+   <head>
+     <meta charset="UTF-8">
+     <title>Dashboard Pariwisata NTB (Destinasi + Industri)</title>
+     <link rel="stylesheet" href="/style.css">  
+     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+     <script src="/main.js"></script>
+ 
+   </head>
+   <body>
+     <header>
+       <h1>Dashboard Pariwisata Provinsi NTB Tahun 2024</h1>
+       <p>Nama: <b>Wulandari</b> | NIM: <b>SI20230035</b></p>
+     </header>
+
+     <section id="filters">
+       <label>Tahun:</label>
+       <select id="filterTahun"></select>
+
+       <label>Pulau:</label>
+       <select id="filterPulau"></select>
+
+       <label>Kawasan Strategis:</label>
+       <select id="filterKawasan"></select>
+     </section>
+
+     <section id="kpi">
+       <div class="card">Total Destinasi: <span id="totalDestinasi">-</span></div>
+       <div class="card">Pulau Terbanyak: <span id="pulauTerbanyak">-</span></div>
+       <div class="card">Kawasan Terbanyak: <span id="kawasanTerbanyak">-</span></div>
+       <div class="card">Tahun Terakhir: <span id="tahunTerakhir">-</span></div>
+       <div class="card">Total Industri Pariwisata 2024: <span id="totalIndustri">-</span></div>
+     </section>
+
+     <section id="charts">
+       <div class="chart-container"><canvas id="chartBarTahun"></canvas></div>
+       <div class="chart-container"><canvas id="chartLineTren"></canvas></div>
+       <div class="chart-container"><canvas id="chartPiePulau"></canvas></div>
+       <div class="chart-container"><canvas id="chartBarKawasan"></canvas></div>
+       <div class="chart-container"><canvas id="chartStackedPulau"></canvas></div>
+       <div class="chart-container"><canvas id="chartDonutKawasan"></canvas></div>
+     </section>
+
+     <h2>Daftar Kawasan Strategis Pariwisata NTB</h2>
+     <table border="1" width="100%" id="tabelData">
+       <thead>
+         <tr>
+           <th>No</th>
+           <th>Nama Pulau</th>
+           <th>Kawasan Strategis</th>
+           <th>Destinasi Wisata</th>
+           <th>Tahun</th>
+         </tr>
+       </thead>
+       <tbody></tbody>
+     </table>
+
+     <script src="/script.js"></script>  
+   </body>
+   </html>
+   

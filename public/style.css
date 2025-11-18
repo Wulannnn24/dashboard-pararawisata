@@ -1,0 +1,65 @@
+/* ===== Global ===== */
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== Header ===== */
+header {
+  background: #004aad;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* ===== Filter Bar ===== */
+#filters {
+  background: white;
+  padding: 10px;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  border-bottom: 1px solid #ccc;
+}
+
+/* ===== KPI Cards ===== */
+#kpi {
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+  background: white;
+}
+
+.card {
+  background: #ffffff;
+  padding: 10px 15px;
+  border-radius: 6px;
+  box-shadow: 0px 2px 4px rgba(0,0,0,0.15);
+  font-weight: bold;
+}
+
+/* ===== Charts Grid ===== */
+#charts {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  padding: 20px;
+  justify-items: center;  
+}
+
+/* ===== Chart Container ===== */
+.chart-container {
+  width: 95%;
+  max-width: 600px;
+  height: 320px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
